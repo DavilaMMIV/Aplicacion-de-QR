@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(150, 134, 62);
+}
+
+#info{
+    color: white;
+    margin-left: 400px;
+    gap: 35px;
+    margin-top: 100px;
+    font-size: 18px;
+}
+
+
+#botones{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-left: 800px;
+    margin-right: 800px;
+    margin-top: 100px;
+}
+
+#qr-code{
+    display: flex;
+    align-items: center;
+    margin-left: 800px;
+    margin-right: 800px;
+    margin-top: 100px;
+}
